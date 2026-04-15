@@ -8,7 +8,9 @@ Use this guide after Claude has already helped you verify:
 
 ## Use Claude Desktop Code
 
-Do this flow in **Claude Desktop Code**.
+This guide is for the **Desktop UI path** in **Claude Desktop Code**.
+
+If you want the command-based path instead, use `docs/cli-plugin-install.md`.
 
 ## Manual steps
 
